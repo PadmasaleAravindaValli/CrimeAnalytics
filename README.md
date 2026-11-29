@@ -192,4 +192,4 @@ streamlit run app.py
 * **Padmasale Aravinda Valli** — Department of CSE (Data Science), Dayananda Sagar University, Bengaluru, India
 * **Varshini B** — Department of CSE (Data Science), Dayananda Sagar University
 * **Vaishnavi TP** — Department of CSE (Data Science), Dayananda Sagar University
-* **Dr. Manasvi Bakshi** — Assistant Professor, Department of CSE (Data Science), Dayananda Sagar University
+* **Prof. Manasvi Bakshi** — Assistant Professor, Department of CSE (Data Science), Dayananda Sagar University
